@@ -5,6 +5,7 @@
 * UI quirks - https://imgur.com/a/JTb58
 * Add contact form
   * CSRF double submit filters
+  * Captcha
 * Change graphics
 * Email sending functionality
 * Remove all remote imports (host everything locally)
