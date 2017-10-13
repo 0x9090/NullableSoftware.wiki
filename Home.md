@@ -1,4 +1,11 @@
 # Nullable.Software Development Project Wiki
 
+## TODO List
 
-UI Quirks - https://imgur.com/a/JTb58
+* UI quirks - https://imgur.com/a/JTb58
+* Add contact form
+  * CSRF double submit filters
+* Change graphics
+* Email sending functionality
+* Remove all remote imports (host everything locally)
+* Blog iframe - https://stackoverflow.com/questions/34313391/can-i-embed-google-blogger-site-into-my-website
