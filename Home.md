@@ -9,4 +9,4 @@
 * Change graphics
 * Email sending functionality
 * Remove all remote imports (host everything locally)
-* Blog iframe - https://stackoverflow.com/questions/34313391/can-i-embed-google-blogger-site-into-my-website
+* Learn Section, Blog iframe - https://stackoverflow.com/questions/34313391/can-i-embed-google-blogger-site-into-my-website
