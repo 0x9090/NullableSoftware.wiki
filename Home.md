@@ -6,7 +6,7 @@
 2. Add contact form (CSRF filters & Captcha)
 3. Change graphics
 4. Email sending functionality
-5. Remove all remote imports (host everything locally)
+5. Remove all remote imports (host [nearly] everything locally)
 6. "Learn" section = Embed blog posts dynamically - [**javascript library**](https://developers.google.com/blogger/docs/1.0/developers_guide_js) (use feeds from the public api)
 
 ## To Know
