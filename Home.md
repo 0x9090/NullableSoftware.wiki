@@ -2,14 +2,14 @@
 
 ## TODO List
 
-* UI quirks - https://imgur.com/a/JTb58
-* Add contact form
+1. UI quirks - https://imgur.com/a/JTb58
+2. Add contact form
   * CSRF double submit filters
   * Captcha
-* Change graphics
-* Email sending functionality
-* Remove all remote imports (host everything locally)
-* "Learn" section, blog iframe - https://stackoverflow.com/questions/34313391/can-i-embed-google-blogger-site-into-my-website
+3. Change graphics
+4. Email sending functionality
+5. Remove all remote imports (host everything locally)
+6. "Learn" section, blog iframe - https://stackoverflow.com/questions/34313391/can-i-embed-google-blogger-site-into-my-website
 
 ## To Know
 
