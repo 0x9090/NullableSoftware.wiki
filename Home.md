@@ -3,9 +3,7 @@
 ## TODO List
 
 1. UI quirks - https://imgur.com/a/JTb58
-2. Add contact form
-  * CSRF double submit filters
-  * Captcha
+2. Add contact form (CSRF filters & Captcha)
 3. Change graphics
 4. Email sending functionality
 5. Remove all remote imports (host everything locally)
