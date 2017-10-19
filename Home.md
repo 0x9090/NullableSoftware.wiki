@@ -7,7 +7,7 @@
 3. Change graphics
 4. Email sending functionality
 5. Remove all remote imports (host [nearly] everything locally)
-6. "Learn" section = Embed blog posts dynamically - [**javascript library**](https://developers.google.com/blogger/docs/1.0/developers_guide_js) (use feeds from the public [**api**](https://developers.google.com/blogger/docs/3.0/reference/posts/list))
+6. "Learn" section = Embed blog posts dynamically - [**javascript library**](https://developers.google.com/blogger/docs/3.0/developers_guide_js) (use feeds from the public [**api**](https://developers.google.com/blogger/docs/3.0/reference/posts/list))
 
 ## To Know
 
@@ -15,6 +15,9 @@
   * The [**resource**](https://github.com/0x9090/NullableSoftware/tree/master/src/main/resources) folder houses all static assets, the public web directory is [**www**](https://github.com/0x9090/NullableSoftware/tree/master/src/main/resources/www), and there is an html [**templates**](https://github.com/0x9090/NullableSoftware/tree/master/src/main/resources/nullable/software/views) folder
 * Blogger
   * blogID=4736130076762882379
+  * Blogger [API Playground](https://developers.google.com/apis-explorer/#p/blogger/v3/)
+  * Javascript [Google Client Library](https://developers.google.com/blogger/docs/3.0/libraries)
+
 
 ## Preview
 ![](https://i.imgur.com/8SjEaTF.png)
