@@ -15,3 +15,6 @@
 
 * Static Assets
   * The [**resource**](https://github.com/0x9090/NullableSoftware/tree/master/src/main/resources) folder houses all static assets, the public web directory is [**www**](https://github.com/0x9090/NullableSoftware/tree/master/src/main/resources/www), and there is an html [**templates**](https://github.com/0x9090/NullableSoftware/tree/master/src/main/resources/nullable/software/views) folder
+
+## Preview
+![](https://i.imgur.com/8SjEaTF.png)
