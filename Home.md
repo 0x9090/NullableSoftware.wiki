@@ -17,7 +17,7 @@
   * blogID=4736130076762882379
   * Blogger [API Playground](https://developers.google.com/apis-explorer/#p/blogger/v3/)
   * Javascript [Google Client Library](https://developers.google.com/blogger/docs/3.0/libraries)
-  * API Call You Need = https://developers.google.com/apis-explorer/#p/blogger/v3/blogger.posts.list?blogId=4736130076762882379
+  * API Call = https://developers.google.com/apis-explorer/#p/blogger/v3/blogger.posts.list?blogId=4736130076762882379
 
 
 ## Preview
