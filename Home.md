@@ -6,7 +6,7 @@
 2. Add contact form (CSRF filters & Captcha)
 3. Change graphics
 4. Email sending functionality
-5. Remove all remote imports - js, css, img, etc. (host [nearly] everything locally) add integrity hashes to all
+5. Remove all remote imports - js, css, img, etc. (host [nearly] everything locally) add [**integrity hashes**](https://blog.compass-security.com/2015/12/subresource-integrity-html-attribute/) to all
 6. "Learn" section = Embed blog posts dynamically - use feeds from the public [**api**](https://developers.google.com/blogger/docs/3.0/reference/posts/list)
 
 ## To Know
